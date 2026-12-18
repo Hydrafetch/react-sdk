@@ -111,7 +111,7 @@ Logos are metered against `logoPullsPerCycle` on your plan and never draw on you
 
 ## Links
 
-- [Documentation](https://docs.hydrafetch.com)
+- [Documentation](https://hydrafetch.com/docs)
 - [OpenAPI specification](https://api.hydrafetch.com/openapi.json)
 
 ## License
